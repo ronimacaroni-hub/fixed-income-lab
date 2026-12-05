@@ -1,0 +1,4 @@
+Bond,Face,CouponPct,Years,YieldPct,Frequency,Units
+Illustrative 2Y,1000,5,2,5.5,2,100
+Illustrative 5Y,1000,6,5,6.5,2,75
+Illustrative 10Y,1000,7,10,7.5,2,50
